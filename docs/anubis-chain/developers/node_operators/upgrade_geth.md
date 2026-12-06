@@ -9,10 +9,10 @@ Updating `geth` is as easy as it gets. You just need to download and install the
 ### Step 1: Compile the New Version or download new pre-build binaries from release
 
 ```bash
-git clone https://github.com/anubis-chain/bsc
-# Enter the folder bsc was cloned into
-cd bsc
-# Compile and install bsc
+git clone https://github.com/anubis-chain/anubis
+# Enter the folder anubis was cloned into
+cd anubis
+# Compile and install geth
 make geth
 ```
 
@@ -20,12 +20,12 @@ make geth
 # Download pre-build binaries
 
 # Linux
-wget   $(curl -s https://api.github.com/repos/bnb-chain/bsc/releases/latest |grep browser_ |grep geth_linux |cut -d\" -f4)
+wget   $(curl -s https://api.github.com/repos/anubis-chain/anubis/releases/latest |grep browser_ |grep geth_linux |cut -d\" -f4)
 mv geth_linux geth
 chmod -v u+x geth
 
 # MacOS
-wget   $(curl -s https://api.github.com/repos/bnb-chain/bsc/releases/latest |grep browser_ |grep geth_mac |cut -d\" -f4)
+wget   $(curl -s https://api.github.com/repos/anubis-chain/anubis/releases/latest |grep browser_ |grep geth_mac |cut -d\" -f4)
 mv geth_mac geth
 chmod -v u+x geth
 make geth

@@ -4,7 +4,7 @@ title: Node Maintenance - Anubis Develop
 
 # Node Maintenance
 ### Binary
-All the clients are suggested to upgrade to the latest release. The [latest version](https://github.com/anubis-chain/bsc/releases/latest) is supposed to be more stable and has better performance.
+All the clients are suggested to upgrade to the latest release. The [latest version](https://github.com/anubis-chain/anubis/releases/latest) is supposed to be more stable and has better performance.
 
 ### Storage
 

@@ -63,7 +63,7 @@ The following addresses are required:
 
 ##### Generate Consensus Address
 
-Download the Anubis geth binary from [the official release page](https://github.com/anubis-chain/bsc/releases/).
+Download the Anubis geth binary from [the official release page](https://github.com/anubis-chain/anubis/releases/).
 
 Note: Make sure you are downloading the correct binary based on your machine's platform, e.g., if you are using MacOS,
 you should download the `geth_mac` file. In the following, we will refer the binary as `geth` for simplicity.

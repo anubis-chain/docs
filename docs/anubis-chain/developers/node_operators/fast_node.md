@@ -17,16 +17,16 @@ Need to re-download snapshot data to restore it to Full Node.**
 
 ## Steps to Run a Fast Node
 
-### Download the pre-build binaries from [release page](https://github.com/anubis-chain/bsc/releases/latest) or follow the instructions below:
+### Download the pre-build binaries from [release page](https://github.com/anubis-chain/anubis/releases/latest) or follow the instructions below:
 
 ```bash
 # Linux
-wget   $(curl -s https://api.github.com/repos/bnb-chain/bsc/releases/latest |grep browser_ |grep geth_linux |cut -d\" -f4)
+wget   $(curl -s https://api.github.com/repos/anubis-chain/anubis/releases/latest |grep browser_ |grep geth_linux |cut -d\" -f4)
 mv geth_linux geth
 chmod -v u+x geth
 
 # MacOS
-wget   $(curl -s https://api.github.com/repos/bnb-chain/bsc/releases/latest |grep browser_ |grep geth_mac |cut -d\" -f4)
+wget   $(curl -s https://api.github.com/repos/anubis-chain/anubis/releases/latest |grep browser_ |grep geth_mac |cut -d\" -f4)
 mv geth_mac geth
 chmod -v u+x geth
 ```
@@ -36,7 +36,7 @@ chmod -v u+x geth
 Download **genesis.json** and **config.toml** by:
 
 ```bash
-wget   $(curl -s https://api.github.com/repos/bnb-chain/bsc/releases/latest |grep browser_ |grep mainnet |cut -d\" -f4)
+wget   $(curl -s https://api.github.com/repos/anubis-chain/anubis/releases/latest |grep browser_ |grep mainnet |cut -d\" -f4)
 unzip mainnet.zip
 ```
 
