@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/anubis.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
     
@@ -33,10 +33,10 @@
     
 
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2008,9 +2008,9 @@
 <li>A: Client(s) → Validator(s)</li>
 <li>B: Client(s) → FullNode(s) → Validator(s)</li>
 </ul>
-<p>Both are acceptable; but <strong><em>B is recommended</em></strong>.</p>
+<p>Both are acceptable; but <em><strong>B is recommended</strong></em>.</p>
 <p><strong>Scenarios Design</strong></p>
-<p>The <strong><em>default</em></strong> design mimics typical transactions in a DeFi application, and the weight parameters enhance the flexibility of adding/removing scenarios with minimal implementation effort.</p>
+<p>The <em><strong>default</strong></em> design mimics typical transactions in a DeFi application, and the weight parameters enhance the flexibility of adding/removing scenarios with minimal implementation effort.</p>
 <table>
 <thead>
 <tr>
@@ -2040,23 +2040,23 @@
 <td>30</td>
 </tr>
 <tr>
-<td>[<strong><em>Optional</em></strong>] ERC721 mint/transfer</td>
+<td>[<em><strong>Optional</strong></em>] ERC721 mint/transfer</td>
 <td>5</td>
 </tr>
 <tr>
-<td>[<strong><em>Optional</em></strong>] ERC1155 mint/Transfer</td>
+<td>[<em><strong>Optional</strong></em>] ERC1155 mint/Transfer</td>
 <td>5</td>
 </tr>
 <tr>
-<td>[<strong><em>Optional</em></strong>] Blob transaction</td>
+<td>[<em><strong>Optional</strong></em>] Blob transaction</td>
 <td>1</td>
 </tr>
 <tr>
-<td>[<strong><em>Optional</em></strong>] EIP7702 transaction</td>
+<td>[<em><strong>Optional</strong></em>] EIP7702 transaction</td>
 <td>1</td>
 </tr>
 <tr>
-<td>[<strong><em>Optional</em></strong>] user-defined contract for the evaluation of <em>CPU intensive operations</em></td>
+<td>[<em><strong>Optional</strong></em>] user-defined contract for the evaluation of <em>CPU intensive operations</em></td>
 <td>100</td>
 </tr>
 </tbody>
@@ -2072,14 +2072,14 @@
 <li>Each active user is allocated native tokens and two ERC20 tokens forming a trading pair. All tokens are distributed equally across active users based on modulo operation results.</li>
 <li>After token allocation, each active user can run any scenario listed above using their allocated tokens.</li>
 <li>A group of distinct test users is pre-selected from active users to serve as load generators.</li>
-<li><strong><em>For transfer scenarios, we use either distinct “to” addresses to maximize the transaction parallelism or a limited set of “to” addresses to minimize it</em></strong>.</li>
+<li><em><strong>For transfer scenarios, we use either distinct “to” addresses to maximize the transaction parallelism or a limited set of “to” addresses to minimize it</strong></em>.</li>
 </ul>
 <p><strong>Data Volume</strong></p>
 <ul>
 <li>A: Generate 1M active users and set up the test scenarios with 100k+ blocks</li>
 <li>B: Generate 25M active users and set up the test scenarios with 1.0M-2.5M blocks</li>
 </ul>
-<p>Both are acceptable, but <strong><em>B is recommended as it includes more blocks, accounts and states changes, which provides insights into how storage growth impacts performance over time</em></strong>.</p>
+<p>Both are acceptable, but <em><strong>B is recommended as it includes more blocks, accounts and states changes, which provides insights into how storage growth impacts performance over time</strong></em>.</p>
 <p><strong>Evaluation Criteria</strong></p>
 <ul>
 <li>No node failures should occur during execution.</li>
@@ -2281,11 +2281,11 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["search.suggest", "search.highlight", "search.share", "navigation.instant", "navigation.tracking", "navigation.integration", "navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.sections", "navigation.prune", "navigation.path", "navigation.top", "navigation.footer", "toc.follow", "content.code.copy", "content.action.edit", "content.tooltips"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["search.suggest", "search.highlight", "search.share", "navigation.instant", "navigation.tracking", "navigation.integration", "navigation.tabs", "navigation.tabs.sticky", "navigation.indexes", "navigation.sections", "navigation.prune", "navigation.path", "navigation.top", "navigation.footer", "toc.follow", "content.code.copy", "content.action.edit", "content.tooltips"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
 
-      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../assets/js/mathjax.js"></script>
       

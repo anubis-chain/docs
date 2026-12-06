@@ -42,7 +42,7 @@
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/json_rpc/anubis-api-list/</loc>
-         <lastmod>2026-04-06</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/json_rpc/json-rpc-endpoint/</loc>
@@ -62,7 +62,7 @@
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/node_operators/fast_node/</loc>
-         <lastmod>2026-04-06</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/node_operators/full_node/</loc>
@@ -74,11 +74,11 @@
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/node_operators/node_maintenance/</loc>
-         <lastmod>2026-04-06</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/node_operators/upgrade_geth/</loc>
-         <lastmod>2026-04-06</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/developers/paymaster/overview/</loc>
@@ -154,7 +154,7 @@
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/validator/create-val/</loc>
-         <lastmod>2026-04-06</lastmod>
+         <lastmod>2026-12-06</lastmod>
     </url>
     <url>
          <loc>https://docs.anubispace.org/anubis-chain/validator/manage-keys/</loc>
