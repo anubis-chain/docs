@@ -5,24 +5,14 @@ title: Wallet Configuration - Anubis Chain (Anubis)
 
 # Wallet configuration
 
-You can use any Ethereum wallet with Anubis. For instance, I will show you how to set up Metamask and Trustwallet for Anubis.
+Use a wallet that supports custom EVM networks, such as MetaMask or Trust Wallet. Choose the network you intend to use and check that the RPC reports the matching chain ID.
 
-   *Testnet*
-
-   - Network Name: Anubis Testnet
-   - RPC URL: [https://rpc.anubispace.org](https://rpc.anubispace.org/)
-   - ChainID: 97
-   - Symbol: tDAI
-   - Explorer: [https://testnet.browser.anubispace.org/](https://testnet.browser.anubispace.org/)
-
-   *Mainnet*
-
-   - Network Name: Anubis Mainnet
-   - RPC URL: [https://rpc.anubispace.org](https://rpc.anubispace.org)
-   - ChainID: 56
-   - Symbol: DAI
-   - Explorer: [https://browser.anubispace.org/](https://browser.anubispace.org/)
-  
+| Setting | Anubis Mainnet | Anubis Testnet |
+| --- | --- | --- |
+| RPC URL | `https://rpc.anubispace.org` | `https://cheras-rpc.anubispace.org/rpc` |
+| Chain ID | `6714` | `202601` |
+| Currency symbol | `DAI` | `DAI` |
+| Block explorer | [AnubisScan](https://anubisscan.io/) | [Testnet explorer](https://cheras-rpc.anubispace.org/) |
 
 ## References - How to configure Trustwallet or Metamask
 
