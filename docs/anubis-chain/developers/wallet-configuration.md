@@ -10,18 +10,18 @@ You can use any Ethereum wallet with Anubis. For instance, I will show you how t
    *Testnet*
 
    - Network Name: Anubis Testnet
-   - RPC URL: [https://rpc.anubispace.org](https://rpc.anubispace.org/)
-   - ChainID: 97
-   - Symbol: tDAI
-   - Explorer: [https://testnet.browser.anubispace.org/](https://testnet.browser.anubispace.org/)
+   - RPC URL: [https://cheras-rpc.anubispace.org/rpc](https://cheras-rpc.anubispace.org/rpc)
+   - ChainID: 202601
+   - Symbol: DAI
+   - Explorer: [https://cheras-rpc.anubispace.org/](https://cheras-rpc.anubispace.org/)
 
    *Mainnet*
 
    - Network Name: Anubis Mainnet
    - RPC URL: [https://rpc.anubispace.org](https://rpc.anubispace.org)
-   - ChainID: 56
+   - ChainID: 6714
    - Symbol: DAI
-   - Explorer: [https://browser.anubispace.org/](https://browser.anubispace.org/)
+   - Explorer: [https://anubisscan.io/](https://anubisscan.io/)
   
 
 ## References - How to configure Trustwallet or Metamask
